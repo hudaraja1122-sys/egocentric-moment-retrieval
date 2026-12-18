@@ -1,0 +1,25 @@
+query,rank,timestamp,similarity
+A person washing a knife with a sponge,1,4.0,0.3558644652366638
+A person washing a knife with a sponge,2,2.0,0.35384485125541687
+A person washing a knife with a sponge,3,0.0,0.3472120761871338
+A person washing dishes in a kitchen sink,1,2.0,0.3549917936325073
+A person washing dishes in a kitchen sink,2,0.0,0.354661226272583
+A person washing dishes in a kitchen sink,3,6.0,0.3446439206600189
+A person cleaning a plate with a sponge,1,2.0,0.3397204875946045
+A person cleaning a plate with a sponge,2,0.0,0.3364652991294861
+A person cleaning a plate with a sponge,3,4.0,0.3326156735420227
+A person washing a spoon,1,0.0,0.3532784581184387
+A person washing a spoon,2,6.0,0.3472368121147156
+A person washing a spoon,3,2.0,0.34679535031318665
+A person cutting vegetables with a knife,1,0.0,0.21072828769683838
+A person cutting vegetables with a knife,2,2.0,0.20662349462509155
+A person cutting vegetables with a knife,3,6.0,0.2002055048942566
+A person drying dishes,1,0.0,0.32842451333999634
+A person drying dishes,2,2.0,0.32272636890411377
+A person drying dishes,3,6.0,0.31882715225219727
+A person picking up a knife,1,4.0,0.22026218473911285
+A person picking up a knife,2,6.0,0.21910865604877472
+A person picking up a knife,3,2.0,0.2129731923341751
+A person washing their hands,1,0.0,0.28885430097579956
+A person washing their hands,2,6.0,0.28627604246139526
+A person washing their hands,3,2.0,0.2844131588935852
